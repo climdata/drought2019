@@ -205,7 +205,7 @@ mp + geom_raster(aes(fill=ti))+
 ```
 
 ```
-## Warning: Removed 309 rows containing missing values (geom_raster).
+## Warning: Removed 310 rows containing missing values (geom_raster).
 ```
 
 ![](PI_and_TI_files/figure-html/ti-1.png)<!-- -->
@@ -253,22 +253,22 @@ summary(mx)
 ## lm(formula = spi1 ~ (pi + ti + t1 + t2)^2, data = tps)
 ## 
 ## Residuals:
-##     Min      1Q  Median      3Q     Max 
-## -2.3954 -0.3216  0.0309  0.3751  2.2241 
+##      Min       1Q   Median       3Q      Max 
+## -2.39510 -0.32151  0.03023  0.37533  2.22398 
 ## 
 ## Coefficients:
 ##              Estimate Std. Error t value Pr(>|t|)    
-## (Intercept) -0.022111   0.015613  -1.416 0.156958    
-## pi           0.580397   0.011890  48.816  < 2e-16 ***
-## ti          -0.061539   0.014539  -4.233 2.46e-05 ***
-## t1           0.087767   0.022241   3.946 8.34e-05 ***
-## t2          -0.062646   0.022497  -2.785 0.005432 ** 
-## pi:ti        0.027615   0.011312   2.441 0.014762 *  
-## pi:t1       -0.026944   0.016749  -1.609 0.107918    
-## pi:t2        0.001693   0.016672   0.102 0.919128    
-## ti:t1        0.113971   0.020057   5.682 1.62e-08 ***
-## ti:t2        0.241652   0.020558  11.755  < 2e-16 ***
-## t1:t2        0.150759   0.044187   3.412 0.000664 ***
+## (Intercept) -0.022300   0.015614  -1.428  0.15345    
+## pi           0.580355   0.011890  48.810  < 2e-16 ***
+## ti          -0.061524   0.014540  -4.231 2.48e-05 ***
+## t1           0.088085   0.022241   3.960 7.87e-05 ***
+## t2          -0.062843   0.022498  -2.793  0.00529 ** 
+## pi:ti        0.027631   0.011312   2.443  0.01471 *  
+## pi:t1       -0.026863   0.016749  -1.604  0.10899    
+## pi:t2        0.001655   0.016673   0.099  0.92094    
+## ti:t1        0.113974   0.020058   5.682 1.62e-08 ***
+## ti:t2        0.241698   0.020559  11.757  < 2e-16 ***
+## t1:t2        0.151401   0.044189   3.426  0.00063 ***
 ## ---
 ## Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
 ## 
@@ -938,7 +938,7 @@ ggplot(data=hhi_periods, aes(y=-hhi.cmax, x=year, size=duration, color=-hhi.avg,
 ```
 
 ```
-## Warning: Removed 331 rows containing missing values (geom_text).
+## Warning: Removed 330 rows containing missing values (geom_text).
 ```
 
 ![](PI_and_TI_files/figure-html/plotPeriods-2.png)<!-- -->

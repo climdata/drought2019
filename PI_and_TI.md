@@ -205,7 +205,7 @@ mp + geom_raster(aes(fill=ti))+
 ```
 
 ```
-## Warning: Removed 310 rows containing missing values (geom_raster).
+## Warning: Removed 311 rows containing missing values (geom_raster).
 ```
 
 ![](PI_and_TI_files/figure-html/ti-1.png)<!-- -->
@@ -254,26 +254,26 @@ summary(mx)
 ## 
 ## Residuals:
 ##      Min       1Q   Median       3Q      Max 
-## -2.39510 -0.32151  0.03023  0.37533  2.22398 
+## -2.39501 -0.32138  0.03092  0.37492  2.22401 
 ## 
 ## Coefficients:
 ##              Estimate Std. Error t value Pr(>|t|)    
-## (Intercept) -0.022300   0.015614  -1.428  0.15345    
-## pi           0.580355   0.011890  48.810  < 2e-16 ***
-## ti          -0.061524   0.014540  -4.231 2.48e-05 ***
-## t1           0.088085   0.022241   3.960 7.87e-05 ***
-## t2          -0.062843   0.022498  -2.793  0.00529 ** 
-## pi:ti        0.027631   0.011312   2.443  0.01471 *  
-## pi:t1       -0.026863   0.016749  -1.604  0.10899    
-## pi:t2        0.001655   0.016673   0.099  0.92094    
-## ti:t1        0.113974   0.020058   5.682 1.62e-08 ***
-## ti:t2        0.241698   0.020559  11.757  < 2e-16 ***
-## t1:t2        0.151401   0.044189   3.426  0.00063 ***
+## (Intercept) -0.022554   0.015612  -1.445 0.148781    
+## pi           0.580391   0.011889  48.818  < 2e-16 ***
+## ti          -0.061539   0.014538  -4.233 2.46e-05 ***
+## t1           0.088349   0.022239   3.973 7.48e-05 ***
+## t2          -0.063274   0.022496  -2.813 0.004982 ** 
+## pi:ti        0.027614   0.011311   2.441 0.014761 *  
+## pi:t1       -0.026904   0.016748  -1.606 0.108412    
+## pi:t2        0.001676   0.016671   0.101 0.919918    
+## ti:t1        0.113987   0.020056   5.683 1.61e-08 ***
+## ti:t2        0.241648   0.020557  11.755  < 2e-16 ***
+## t1:t2        0.152298   0.044185   3.447 0.000584 ***
 ## ---
 ## Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
 ## 
-## Residual standard error: 0.5743 on 1369 degrees of freedom
-## Multiple R-squared:  0.6867,	Adjusted R-squared:  0.6844 
+## Residual standard error: 0.5742 on 1369 degrees of freedom
+## Multiple R-squared:  0.6868,	Adjusted R-squared:  0.6845 
 ## F-statistic: 300.1 on 10 and 1369 DF,  p-value: < 2.2e-16
 ```
 
@@ -938,7 +938,7 @@ ggplot(data=hhi_periods, aes(y=-hhi.cmax, x=year, size=duration, color=-hhi.avg,
 ```
 
 ```
-## Warning: Removed 330 rows containing missing values (geom_text).
+## Warning: Removed 332 rows containing missing values (geom_text).
 ```
 
 ![](PI_and_TI_files/figure-html/plotPeriods-2.png)<!-- -->
